@@ -7,12 +7,12 @@ public:
         int col0 = 1;
         for(int i = 0; i < m; i++){
             for(int j = 0; j < n; j++){
-                if(j == 0 && matrix[i][0] == 0){
-                    col0 = 0;
-                }
-                else{
-                    if(matrix[i][j] == 0){
-                        matrix[i][0] = 0;
+                if(matrix[i][j] == 0){
+                    matrix[i][0] = 0;
+                    if(j == 0){
+                        col0 = 0;
+                    }
+                    else{
                         matrix[0][j] = 0;
                     }
                 }
