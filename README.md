@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/mohammadanas8055/DSA-Journey_On_Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0661-image-smoother](https://github.com/mohammadanas8055/DSA-Journey_On_Leetcode/tree/master/0661-image-smoother) |
 | [0682-baseball-game](https://github.com/mohammadanas8055/DSA-Journey_On_Leetcode/tree/master/0682-baseball-game) |
+| [0704-binary-search](https://github.com/mohammadanas8055/DSA-Journey_On_Leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/mohammadanas8055/DSA-Journey_On_Leetcode/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/mohammadanas8055/DSA-Journey_On_Leetcode/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/mohammadanas8055/DSA-Journey_On_Leetcode/tree/master/0832-flipping-an-image) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mohammadanas8055/DSA-Journey_On_Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/mohammadanas8055/DSA-Journey_On_Leetcode/tree/master/0268-missing-number) |
 | [0493-reverse-pairs](https://github.com/mohammadanas8055/DSA-Journey_On_Leetcode/tree/master/0493-reverse-pairs) |
+| [0704-binary-search](https://github.com/mohammadanas8055/DSA-Journey_On_Leetcode/tree/master/0704-binary-search) |
 ## Tree
 |  |
 | ------- |
