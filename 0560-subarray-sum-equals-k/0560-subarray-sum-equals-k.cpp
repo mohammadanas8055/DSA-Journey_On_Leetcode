@@ -4,12 +4,10 @@ public:
         unordered_map<long long, int> mpp;
         long long sum = 0;
         int count = 0;
+        mpp[0] = 1;
         for(int i = 0; i < nums.size(); i++){
             sum += nums[i];
 
-            if(sum == k){
-                count++;
-            }
             long long pre = sum - k;
 
             if(mpp.find(pre) != mpp.end()){
